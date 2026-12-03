@@ -3,14 +3,12 @@
 
 ## About Me
 
-Backend Development | Computer Systems | Efficient AI/ML
-
 Hi, I'm Sasha! I'm currently studying Computer Science & Engineering at MIT (class of 2027)!
 
 I am particularly excited about:
-- product-minded engineering
 - data-intensive applications  
 - operating systems
+- high-performance networking
 - efficient AI inference
 
 Languages: C, C++, Java, Python, Go, Javascript/Typescript
